@@ -1,0 +1,169 @@
+import React from "react";
+
+export default function PhotographyWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans">
+      <header className="bg-white shadow sticky top-0 z-40">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 bg-black text-white rounded-md flex items-center justify-center font-bold">PH</div>
+            <div>
+              <h1 className="text-lg font-bold">PHOTOGRAPHY</h1>
+              <p className="text-xs text-gray-500">Sports & Fitness — Fast Edits • Real Results</p>
+            </div>
+          </div>
+          <nav className="hidden md:flex gap-6 items-center text-sm">
+            <a href="#portfolio" className="hover:underline">Portfolio</a>
+            <a href="#packages" className="hover:underline">Packages</a>
+            <a href="#testimonials" className="hover:underline">Testimonials</a>
+            <a href="#contact" className="text-white bg-black px-4 py-2 rounded-md">Book Me</a>
+          </nav>
+          <div className="md:hidden">{/* mobile nav placeholder */}</div>
+        </div>
+      </header>
+
+      <main className="max-w-6xl mx-auto px-6 py-12">
+        {/* HERO */}
+        <section className="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 className="text-4xl font-extrabold leading-tight">Sports & Fitness Photography That Makes You Look Elite</h2>
+            <p className="mt-4 text-gray-700">Fast edits, hype reels, and reliable coverage for athletes, teams, and gyms. Based on real-school experience and built for social media.</p>
+            <div className="mt-6 flex gap-4">
+              <a href="#contact" className="bg-black text-white px-5 py-3 rounded-md font-semibold">Book a Shoot</a>
+              <a href="#portfolio" className="px-5 py-3 rounded-md border">View Portfolio</a>
+            </div>
+
+            <div className="mt-8 bg-white p-4 rounded-md shadow">
+              <p className="text-sm"><strong>Quick facts:</strong> 930 IG followers • Media days, football, soccer, lacrosse experience • Fast same-day edits available</p>
+            </div>
+          </div>
+
+          <div className="rounded-lg overflow-hidden">
+            <img src="https://source.unsplash.com/collection/190727/800x600" alt="hero-sports" className="w-full h-96 object-cover" />
+          </div>
+        </section>
+
+        {/* PORTFOLIO */}
+        <section id="portfolio" className="mt-16">
+          <h3 className="text-2xl font-bold">Portfolio</h3>
+          <p className="text-gray-600 mt-2">Selection of top action, portraits, and gym content. (Only best shots — quality over quantity.)</p>
+
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {Array.from({ length: 9 }).map((_, i) => (
+              <div key={i} className="rounded overflow-hidden bg-white shadow">
+                <img src={`https://source.unsplash.com/random/800x600?sig=${i}&sports`} alt={`shot-${i}`} className="w-full h-56 object-cover" />
+                <div className="p-3">
+                  <p className="text-sm font-medium">Athlete Shot #{i + 1}</p>
+                  <p className="text-xs text-gray-500">Action • Gym • Portrait</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* PACKAGES */}
+        <section id="packages" className="mt-16">
+          <h3 className="text-2xl font-bold">Packages & Pricing</h3>
+          <p className="text-gray-600 mt-2">Simple, clear packages — add-ons available for reels and fast edits.</p>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 bg-white rounded shadow">
+              <h4 className="font-bold text-lg">Athlete Mini — $40</h4>
+              <ul className="mt-3 text-sm space-y-2 text-gray-600">
+                <li>15 minutes</li>
+                <li>10 edited photos</li>
+                <li>1 portrait + 1 action</li>
+              </ul>
+              <div className="mt-4"><a href="#contact" className="inline-block bg-black text-white px-4 py-2 rounded">Book</a></div>
+            </div>
+
+            <div className="p-6 bg-white rounded shadow">
+              <h4 className="font-bold text-lg">Gym Session — $75</h4>
+              <ul className="mt-3 text-sm space-y-2 text-gray-600">
+                <li>30 minutes</li>
+                <li>15 edited photos</li>
+                <li>1 short reel</li>
+              </ul>
+              <div className="mt-4"><a href="#contact" className="inline-block bg-black text-white px-4 py-2 rounded">Book</a></div>
+            </div>
+
+            <div className="p-6 bg-white rounded shadow">
+              <h4 className="font-bold text-lg">Game/Media Day — $120</h4>
+              <ul className="mt-3 text-sm space-y-2 text-gray-600">
+                <li>1 game or media day</li>
+                <li>30+ edited photos</li>
+                <li>Fast delivery</li>
+              </ul>
+              <div className="mt-4"><a href="#contact" className="inline-block bg-black text-white px-4 py-2 rounded">Book</a></div>
+            </div>
+          </div>
+        </section>
+
+        {/* TESTIMONIALS */}
+        <section id="testimonials" className="mt-16">
+          <h3 className="text-2xl font-bold">Testimonials</h3>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-4 bg-white rounded shadow">
+              <p className="italic">"Quick edits and great energy — players loved the photos!"</p>
+              <p className="mt-3 text-sm font-semibold">— Coach T.</p>
+            </div>
+            <div className="p-4 bg-white rounded shadow">
+              <p className="italic">"Brought life to our gym’s IG — consistent and professional."</p>
+              <p className="mt-3 text-sm font-semibold">— Gym Owner</p>
+            </div>
+            <div className="p-4 bg-white rounded shadow">
+              <p className="italic">"The hype reel got 2k views — athletes reposted instantly."</p>
+              <p className="mt-3 text-sm font-semibold">— Athlete S.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* BTS + INSTAGRAM */}
+        <section className="mt-16 grid md:grid-cols-2 gap-8">
+          <div>
+            <h4 className="text-xl font-bold">Behind the Scenes</h4>
+            <p className="text-gray-600 mt-2">Show how you work — keep it real. Use BTS photos and short clips to build trust.</p>
+            <div className="mt-4 grid grid-cols-2 gap-3">
+              <img src="https://source.unsplash.com/random/400x300?behind-the-scenes" alt="bts1" className="w-full h-28 object-cover rounded" />
+              <img src="https://source.unsplash.com/random/400x300?gear" alt="bts2" className="w-full h-28 object-cover rounded" />
+              <img src="https://source.unsplash.com/random/400x300?team" alt="bts3" className="w-full h-28 object-cover rounded" />
+              <img src="https://source.unsplash.com/random/400x300?editing" alt="bts4" className="w-full h-28 object-cover rounded" />
+            </div>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-bold">Instagram Feed</h4>
+            <p className="text-gray-600 mt-2">Embed your feed or show latest posts — this keeps the site fresh automatically.</p>
+            <div className="mt-4 grid grid-cols-3 gap-2">
+              {Array.from({ length: 6 }).map((_, i) => (
+                <img key={i} src={`https://source.unsplash.com/random/200x200?sig=${i}&fitness`} alt={`ig-${i}`} className="w-full h-20 object-cover rounded" />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section id="contact" className="mt-16 bg-white p-6 rounded shadow">
+          <h3 className="text-2xl font-bold">Contact & Booking</h3>
+          <p className="text-gray-600 mt-2">Simple form: name, email/IG, what you need, preferred date. Or DM on Instagram for fastest replies.</p>
+
+          <form className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input className="border p-3 rounded" placeholder="Full name" />
+            <input className="border p-3 rounded" placeholder="Email or Instagram handle" />
+            <input className="border p-3 rounded md:col-span-2" placeholder="What service do you want (athlete/gym/game)" />
+            <textarea className="border p-3 rounded md:col-span-2" placeholder="Any details or preferred dates" rows={4} />
+            <div className="md:col-span-2 flex gap-4">
+              <button type="button" className="bg-black text-white px-4 py-2 rounded">Send</button>
+              <a href="https://instagram.com" target="_blank" rel="noreferrer" className="underline">DM on Instagram</a>
+            </div>
+          </form>
+        </section>
+
+        {/* FOOTER */}
+        <footer className="mt-16 text-center text-sm text-gray-600">
+          <p>© {new Date().getFullYear()} Your Name — Sports & Fitness Photography • Fast Edits • Bookings via Instagram</p>
+        </footer>
+      </main>
+    </div>
+  );
+}
